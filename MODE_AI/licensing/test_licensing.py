@@ -6,7 +6,7 @@ import unittest
 
 from royalty_model import (calculate_product, quarter_statement, quarter_deadline,
                            quarter_period, PAYMENT_RECIPIENT, PAYMENT_CONTACT)
-from validate_licensing import validate_contract_text, inherited_main_changes
+from validate_licensing import validate_contract_text, inherited_main_changes, mode_scope_changes
 
 HERE = Path(__file__).resolve().parent
 
@@ -149,3 +149,15 @@ class InheritedMainScopeTests(unittest.TestCase):
         self.assertEqual(inherited_main_changes(
             {'unchanged.txt'}, {'unchanged.txt': 'same'}, {'unchanged.txt': 'same'},
             {'unchanged.txt': 'same'}, set()), set())
+
+
+class ModePublicationScopeTests(unittest.TestCase):
+    def test_research_additions_are_outside_mode_license_scope(self):
+        self.assertEqual(mode_scope_changes({
+            'content/corpus.json', 'content/sources/new-paper.pdf',
+            'tests/test_corpus.py', 'reports/research-review.md'}), set())
+
+    def test_all_mode_changes_remain_in_scope(self):
+        paths = {'MODE_AI/core.py', 'MODE_AI/licensing/validate_licensing.py',
+                 'MODE_AI/README.md', 'MODE_AI/new-private-file.py'}
+        self.assertEqual(mode_scope_changes(paths | {'content/corpus.json'}), paths)

@@ -1,0 +1,126 @@
+{
+  "downloaded": 15,
+  "new_records": 12,
+  "original_pdfs_added": 11,
+  "text_only_no_images": 1,
+  "duplicates_skipped": 3,
+  "decisions": [
+    {
+      "filename": "The_Economics_of_Reliability_v1.1.pdf",
+      "decision": "ADD_ORIGINAL_PDF",
+      "id": "the-economics-of-reliability",
+      "original_sha256": "d9f404ee0564804986b9f34ae7e629e93fb03870e1a1a61a7a8e250fb8c8043e",
+      "published_sha256": "d9f404ee0564804986b9f34ae7e629e93fb03870e1a1a61a7a8e250fb8c8043e",
+      "pages": 14
+    },
+    {
+      "filename": "Activity_Without_Transition_Publication_Edition.pdf",
+      "decision": "ADD_TEXT_ONLY_NO_IMAGES",
+      "id": "activity-without-transition",
+      "original_sha256": "bbe3df212da5a8cc99036c4d7011b00c0807e3e29691ec8ec83abcc8a4027f84",
+      "published_sha256": "b2474cd7d70edad0c45cf24e10ffc0896a33d0961c59a88e541bd60b97308c0c",
+      "pages": 20
+    },
+    {
+      "filename": "CONNECTED_NOT_OPERATIONAL_OpenAI_GitHub_Case_Study_v3_FULL.pdf",
+      "decision": "ADD_ORIGINAL_PDF",
+      "id": "connected-is-not-operational",
+      "original_sha256": "a16de50d7ddb502d61c1caaa4f0528c5fd413360931ab13c4b312e1c6fe4030a",
+      "published_sha256": "a16de50d7ddb502d61c1caaa4f0528c5fd413360931ab13c4b312e1c6fe4030a",
+      "pages": 9
+    },
+    {
+      "filename": "Who_Governs_The_Government_Public_Edition_November_24_2026.pdf",
+      "decision": "ADD_ORIGINAL_PDF",
+      "id": "who-governs-the-government",
+      "original_sha256": "197478336173511fdcc4899e3c4c2229c5bd1afffccab185be7c7e15ef9da4ef",
+      "published_sha256": "197478336173511fdcc4899e3c4c2229c5bd1afffccab185be7c7e15ef9da4ef",
+      "pages": 10
+    },
+    {
+      "filename": "THE_BURDEN_OF_AUTHORITY_PUBLIC_EDITION_2026-11-30_FINAL (1).pdf",
+      "decision": "ADD_ORIGINAL_PDF",
+      "id": "the-burden-of-authority",
+      "original_sha256": "32fdabfe1548bf66cd5c92e25901565bf61a23676c8009c868a38d3a171af98c",
+      "published_sha256": "32fdabfe1548bf66cd5c92e25901565bf61a23676c8009c868a38d3a171af98c",
+      "pages": 83
+    },
+    {
+      "filename": "The_Illegitimacy_Public_Edition_Revised_November_24_2026.pdf",
+      "decision": "ADD_ORIGINAL_PDF",
+      "id": "the-illegitimacy",
+      "original_sha256": "5fa970e7321de0a89f5e0af81181b7cf68fe6f7949a3570a7a749d29a928c57f",
+      "published_sha256": "5fa970e7321de0a89f5e0af81181b7cf68fe6f7949a3570a7a749d29a928c57f",
+      "pages": 7
+    },
+    {
+      "filename": "Judgment_Before_Collapse.pdf",
+      "decision": "ADD_ORIGINAL_PDF",
+      "id": "judgment-before-collapse",
+      "original_sha256": "c05122588e85bb6917ed979424b611af3e66c9bd014ce0b4c5fb64f0c4a20c5e",
+      "published_sha256": "c05122588e85bb6917ed979424b611af3e66c9bd014ce0b4c5fb64f0c4a20c5e",
+      "pages": 6
+    },
+    {
+      "filename": "WTF_IS_OPENAI_BUILDING_Verified_Public_Edition_November_9_2026.pdf",
+      "decision": "ADD_ORIGINAL_PDF",
+      "id": "wtf-is-openai-building",
+      "original_sha256": "95ab42dc568c01e4839c995d09bf3f396d00b77786ff74da90e4f02369598837",
+      "published_sha256": "95ab42dc568c01e4839c995d09bf3f396d00b77786ff74da90e4f02369598837",
+      "pages": 9
+    },
+    {
+      "filename": "Super_Intelligence_Public_Edition_December_2_2026.pdf",
+      "decision": "ADD_ORIGINAL_PDF",
+      "id": "super-intelligence",
+      "original_sha256": "5f225dd55e68af48dae7e00e2e7f0eff6a195c27746026da3ff2eedf3e2b85fc",
+      "published_sha256": "5f225dd55e68af48dae7e00e2e7f0eff6a195c27746026da3ff2eedf3e2b85fc",
+      "pages": 11
+    },
+    {
+      "filename": "Selective_Scrutiny_From_Divine_Authority_to_Artificial_Intelligence_v3.pdf",
+      "decision": "ADD_ORIGINAL_PDF",
+      "id": "selective-scrutiny",
+      "original_sha256": "eccc43523851a5f804425568841dff78e60ec2207e54b4d482e37273440993b1",
+      "published_sha256": "eccc43523851a5f804425568841dff78e60ec2207e54b4d482e37273440993b1",
+      "pages": 31
+    },
+    {
+      "filename": "I_Want_My_40_Acres_and_a_Mule.pdf",
+      "decision": "ADD_ORIGINAL_PDF",
+      "id": "i-want-my-40-acres-and-a-mule",
+      "original_sha256": "48a4aec62ecd1d3ec61aeede7f89b2d952c58845a1e105ce852646eeba711278",
+      "published_sha256": "48a4aec62ecd1d3ec61aeede7f89b2d952c58845a1e105ce852646eeba711278",
+      "pages": 7
+    },
+    {
+      "filename": "The_Loophole_Society_Public_Edition.pdf",
+      "decision": "ADD_ORIGINAL_PDF",
+      "id": "the-loophole-society",
+      "original_sha256": "4e2db021a4bed167f8a727dafc923d4cc872818f19f30871b1a71687d2b79300",
+      "published_sha256": "4e2db021a4bed167f8a727dafc923d4cc872818f19f30871b1a71687d2b79300",
+      "pages": 3
+    },
+    {
+      "filename": "Replit_Case_Study_2_Execution_Without_Provenance_Public_Evidence_Edition_v1.1.pdf",
+      "decision": "SKIP_EXACT_DUPLICATE",
+      "existing_id": "replit-provenance",
+      "original_sha256": "602e496ca84add7db24149ce664048003ec8c9a3d42f9e6008e3056277a541f3",
+      "reason": "Matches existing original hash. Preserve existing published text edition and its privacy filtering; do not add a duplicate or expose withheld binary."
+    },
+    {
+      "filename": "Replit_Case_Study_3_Cross_System_Authority_Boundary_Public_Evidence_Edition_v1.2.pdf",
+      "decision": "SKIP_EXACT_DUPLICATE",
+      "existing_id": "replit-cross-system-authority",
+      "original_sha256": "c0830bc79dc76cc57d0036009bf7b78554776143b271fadc814be1cc05efb130",
+      "reason": "Matches existing original hash. Preserve existing published text edition and its privacy filtering; do not add a duplicate or expose withheld binary."
+    },
+    {
+      "filename": "Replit_Agent_Control_Case_Study_Public_Edition.pdf",
+      "decision": "SKIP_EXACT_DUPLICATE",
+      "existing_id": "replit-authorization",
+      "original_sha256": "e293212ebaba99f46b9c5929f4288f288d3ad6816103ad8ecfe14fa3c1cead62",
+      "reason": "Matches existing original hash. Preserve existing published text edition and its privacy filtering; do not add a duplicate or expose withheld binary."
+    }
+  ]
+}

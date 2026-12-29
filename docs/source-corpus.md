@@ -53,3 +53,10 @@ The first PDF's filename says v2, but the document does not state a numbered ver
 The original November DOCX was held after operator review. The operator then specifically supplied and requested the GitHub Markdown; it is added unchanged, including its local paths and evidence references. No private referenced artifacts, credentials, runtime data or current MODE implementation are imported. Its reported tests are not tests run by this publication. The source chronology preserves the requested November 1 date and November 2 completion, with older sources unchanged.
 
 The proposal has 40 records and 72 HTML pages. The public verifier compares bytes, supporting original PDF and Markdown downloads. These additions are isolated from pending PR #2 and the MODE source/licensing branch; no other pending publication is merged into this PR.
+
+
+## December 29 research additions
+
+The batch registers twelve new works, preserving three duplicate Replit cases at their existing canonical records and safer privacy-filtered editions. Eleven originals are distributed as reviewed PDFs. Activity Without Transition is a text-only extraction: no images, LinkedIn screenshots or original PDF are included. The importer preserves this explicitly withheld-original edition and rejects re-extraction requests. Its manifest records the original hash privately verifiable against the supplied file, the published text hash and the image omission. Source date/version labels come from the document, not download or metadata timestamps.
+
+The MODE license validator now confines its change-scope guard to MODE_AI paths; independent research additions are checked by the publication suite. Frozen 477-file checks, commercial terms and legal-evidence disclosures remain intact. The report and decision JSON record all fifteen input outcomes.

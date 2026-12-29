@@ -652,5 +652,199 @@
     "source_pdf_pages": null,
     "redaction_counts": {},
     "edition": "original bytes; no modifications"
+  },
+  {
+    "id": "the-economics-of-reliability",
+    "original_filename": "The_Economics_of_Reliability_v1.1.pdf",
+    "identity": {
+      "title": "THE ECONOMICS OF RELIABILITY",
+      "subtitle": "Why Reliable AI Is Essential to Affordable Human Innovation",
+      "version": "1.1",
+      "date": "2026-12-26",
+      "status": "Research Paper, Version 1.1"
+    },
+    "original_sha256": "d9f404ee0564804986b9f34ae7e629e93fb03870e1a1a61a7a8e250fb8c8043e",
+    "published_sha256": "d9f404ee0564804986b9f34ae7e629e93fb03870e1a1a61a7a8e250fb8c8043e",
+    "source_pdf_pages": 14,
+    "redaction_counts": {},
+    "edition": "original bytes; no modifications"
+  },
+  {
+    "id": "activity-without-transition",
+    "original_filename": "Activity_Without_Transition_Publication_Edition.pdf",
+    "identity": {
+      "title": "Activity Without Transition",
+      "subtitle": "LinkedIn, professional engagement, and the infrastructure gap between conversation and real-world execution",
+      "version": null,
+      "date": "September 2026",
+      "status": "Publication Edition"
+    },
+    "original_sha256": "bbe3df212da5a8cc99036c4d7011b00c0807e3e29691ec8ec83abcc8a4027f84",
+    "published_sha256": "b2474cd7d70edad0c45cf24e10ffc0896a33d0961c59a88e541bd60b97308c0c",
+    "source_pdf_pages": 20,
+    "redaction_counts": {},
+    "edition": "text-only extraction; all images and original PDF withheld by operator instruction",
+    "images_omitted": true,
+    "original_pdf_withheld": true
+  },
+  {
+    "id": "connected-is-not-operational",
+    "original_filename": "CONNECTED_NOT_OPERATIONAL_OpenAI_GitHub_Case_Study_v3_FULL.pdf",
+    "identity": {
+      "title": "CONNECTED IS NOT OPERATIONAL",
+      "subtitle": "The Hidden Cost of AI Product Contradictions",
+      "version": "Filename v3; no internal numbered version stated",
+      "date": "2026-08-26",
+      "status": "Observed Case Study"
+    },
+    "original_sha256": "a16de50d7ddb502d61c1caaa4f0528c5fd413360931ab13c4b312e1c6fe4030a",
+    "published_sha256": "a16de50d7ddb502d61c1caaa4f0528c5fd413360931ab13c4b312e1c6fe4030a",
+    "source_pdf_pages": 9,
+    "redaction_counts": {},
+    "edition": "original bytes; no modifications"
+  },
+  {
+    "id": "who-governs-the-government",
+    "original_filename": "Who_Governs_The_Government_Public_Edition_November_24_2026.pdf",
+    "identity": {
+      "title": "WHO GOVERNS THE GOVERNMENT?",
+      "subtitle": "A Government That Cannot Constrain Itself Cannot Claim Unquestioned Authority Over Millions",
+      "version": null,
+      "date": "2026-11-24",
+      "status": "Public Edition"
+    },
+    "original_sha256": "197478336173511fdcc4899e3c4c2229c5bd1afffccab185be7c7e15ef9da4ef",
+    "published_sha256": "197478336173511fdcc4899e3c4c2229c5bd1afffccab185be7c7e15ef9da4ef",
+    "source_pdf_pages": 10,
+    "redaction_counts": {},
+    "edition": "original bytes; no modifications"
+  },
+  {
+    "id": "the-burden-of-authority",
+    "original_filename": "THE_BURDEN_OF_AUTHORITY_PUBLIC_EDITION_2026-11-30_FINAL (1).pdf",
+    "identity": {
+      "title": "THE BURDEN OF AUTHORITY",
+      "subtitle": "If You Govern My Life, You Answer for the Consequences",
+      "version": null,
+      "date": "2026-11-30",
+      "status": "Public Edition, 46 Sections"
+    },
+    "original_sha256": "32fdabfe1548bf66cd5c92e25901565bf61a23676c8009c868a38d3a171af98c",
+    "published_sha256": "32fdabfe1548bf66cd5c92e25901565bf61a23676c8009c868a38d3a171af98c",
+    "source_pdf_pages": 83,
+    "redaction_counts": {},
+    "edition": "original bytes; no modifications"
+  },
+  {
+    "id": "the-illegitimacy",
+    "original_filename": "The_Illegitimacy_Public_Edition_Revised_November_24_2026.pdf",
+    "identity": {
+      "title": "THE ILLEGITIMACY",
+      "subtitle": "We the People - Authority Before Authorization",
+      "version": null,
+      "date": "2026-11-24",
+      "status": "Public Edition, revised November 24, 2026"
+    },
+    "original_sha256": "5fa970e7321de0a89f5e0af81181b7cf68fe6f7949a3570a7a749d29a928c57f",
+    "published_sha256": "5fa970e7321de0a89f5e0af81181b7cf68fe6f7949a3570a7a749d29a928c57f",
+    "source_pdf_pages": 7,
+    "redaction_counts": {},
+    "edition": "original bytes; no modifications"
+  },
+  {
+    "id": "judgment-before-collapse",
+    "original_filename": "Judgment_Before_Collapse.pdf",
+    "identity": {
+      "title": "Judgment Before Collapse",
+      "subtitle": "Human Agency, the Responsibility of Creation, and the Recurrence of Civilization",
+      "version": null,
+      "date": "2026-12-27",
+      "status": "Research Paper"
+    },
+    "original_sha256": "c05122588e85bb6917ed979424b611af3e66c9bd014ce0b4c5fb64f0c4a20c5e",
+    "published_sha256": "c05122588e85bb6917ed979424b611af3e66c9bd014ce0b4c5fb64f0c4a20c5e",
+    "source_pdf_pages": 6,
+    "redaction_counts": {},
+    "edition": "original bytes; no modifications"
+  },
+  {
+    "id": "wtf-is-openai-building",
+    "original_filename": "WTF_IS_OPENAI_BUILDING_Verified_Public_Edition_November_9_2026.pdf",
+    "identity": {
+      "title": "WTF IS OPENAI BUILDING?",
+      "subtitle": "An Investigation into AI Capability, Execution Reliability, Continuity, and Operational Accountability",
+      "version": null,
+      "date": "2026-11-09",
+      "status": "Public Research Edition; source labels Verified Source Review"
+    },
+    "original_sha256": "95ab42dc568c01e4839c995d09bf3f396d00b77786ff74da90e4f02369598837",
+    "published_sha256": "95ab42dc568c01e4839c995d09bf3f396d00b77786ff74da90e4f02369598837",
+    "source_pdf_pages": 9,
+    "redaction_counts": {},
+    "edition": "original bytes; no modifications"
+  },
+  {
+    "id": "super-intelligence",
+    "original_filename": "Super_Intelligence_Public_Edition_December_2_2026.pdf",
+    "identity": {
+      "title": "Super Intelligence",
+      "subtitle": "Before We Declare Its Arrival, Establish What It Is",
+      "version": null,
+      "date": "2026-12-02",
+      "status": "Public Edition"
+    },
+    "original_sha256": "5f225dd55e68af48dae7e00e2e7f0eff6a195c27746026da3ff2eedf3e2b85fc",
+    "published_sha256": "5f225dd55e68af48dae7e00e2e7f0eff6a195c27746026da3ff2eedf3e2b85fc",
+    "source_pdf_pages": 11,
+    "redaction_counts": {},
+    "edition": "original bytes; no modifications"
+  },
+  {
+    "id": "selective-scrutiny",
+    "original_filename": "Selective_Scrutiny_From_Divine_Authority_to_Artificial_Intelligence_v3.pdf",
+    "identity": {
+      "title": "Selective Scrutiny: From Divine Authority to Artificial Intelligence",
+      "subtitle": "Human Agency and the Conditions of Legitimate Governance",
+      "version": "v3",
+      "date": "2026-12-29",
+      "status": "Revised research and governance proposal"
+    },
+    "original_sha256": "eccc43523851a5f804425568841dff78e60ec2207e54b4d482e37273440993b1",
+    "published_sha256": "eccc43523851a5f804425568841dff78e60ec2207e54b4d482e37273440993b1",
+    "source_pdf_pages": 31,
+    "redaction_counts": {},
+    "edition": "original bytes; no modifications"
+  },
+  {
+    "id": "i-want-my-40-acres-and-a-mule",
+    "original_filename": "I_Want_My_40_Acres_and_a_Mule.pdf",
+    "identity": {
+      "title": "I WANT MY 40 ACRES AND A MULE",
+      "subtitle": "A challenge to American authority, social participation, and the debt nobody wants to answer for",
+      "version": null,
+      "date": "November 2026",
+      "status": "Public Essay"
+    },
+    "original_sha256": "48a4aec62ecd1d3ec61aeede7f89b2d952c58845a1e105ce852646eeba711278",
+    "published_sha256": "48a4aec62ecd1d3ec61aeede7f89b2d952c58845a1e105ce852646eeba711278",
+    "source_pdf_pages": 7,
+    "redaction_counts": {},
+    "edition": "original bytes; no modifications"
+  },
+  {
+    "id": "the-loophole-society",
+    "original_filename": "The_Loophole_Society_Public_Edition.pdf",
+    "identity": {
+      "title": "The Loophole Society",
+      "subtitle": "When Compliance Replaces Responsibility",
+      "version": null,
+      "date": "2026-12-02",
+      "status": "Public Edition"
+    },
+    "original_sha256": "4e2db021a4bed167f8a727dafc923d4cc872818f19f30871b1a71687d2b79300",
+    "published_sha256": "4e2db021a4bed167f8a727dafc923d4cc872818f19f30871b1a71687d2b79300",
+    "source_pdf_pages": 3,
+    "redaction_counts": {},
+    "edition": "original bytes; no modifications"
   }
 ]

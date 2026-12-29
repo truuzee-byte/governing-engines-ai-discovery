@@ -164,6 +164,8 @@ def build(config, out):
         body += '<section><h2>Research terms</h2><ul>' + ''.join('<li>' + e(t) + '</li>' for t in d['terms']) + '</ul></section>'
         if m.get('edition') == 'original bytes; no modifications':
             body += f'<section><h2>Inspectable source</h2><p><a href="../../{source_path}">Read or download the complete original document</a>. Original bytes are preserved without rewriting, reformatting or redaction.</p>'
+        elif m.get('images_omitted') is True:
+            body += f'<section><h2>Inspectable source</h2><p><a href="../../{source_path}">Read or download the text-only source edition</a>. No LinkedIn screenshots or other images are included. The original PDF is withheld by operator instruction. Text and exhibit captions are extracted from the source; page markers preserve source-page references, but visual layout is not reproduced.</p>'
         else:
             body += f'<section><h2>Inspectable source</h2><p><a href="../../{source_path}">Read or download the public source text edition</a>. '
             body += 'This extraction preserves the supplied wording with marked privacy redactions; it is not the original PDF/DOCX or a layout-faithful replacement. PDF page markers identify source pages. DOCX tables and mathematical notation may require the original for visual interpretation.</p>'

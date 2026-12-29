@@ -54,7 +54,7 @@ def ingest(directory, ids=None):
     records = json.loads((ROOT / 'content/corpus.json').read_text(encoding='utf-8'))['documents']
     manifest_path = ROOT / 'content/source-manifest.json'
     previous = json.loads(manifest_path.read_text(encoding='utf-8')) if manifest_path.exists() else []
-    originals = {m['id'] for m in previous if m.get('edition') == 'original bytes; no modifications'}
+    originals = {m['id'] for m in previous if m.get('edition') == 'original bytes; no modifications' or m.get('original_pdf_withheld') is True}
     if ids and originals.intersection(ids):
         raise ValueError('Approved originals require explicit byte-preserving review; extraction is prohibited')
     if ids:

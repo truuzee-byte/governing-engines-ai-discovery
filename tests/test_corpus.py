@@ -11,9 +11,27 @@ class CorpusTests(unittest.TestCase):
 
     def test_corpus_inventory_and_graph(self):
         result = p.validate('https://example.invalid/research', report=False)
-        self.assertEqual(result['corpus']['source_records'], 40)
-        self.assertEqual(result['pages'], 72)
+        self.assertEqual(result['corpus']['source_records'], 52)
+        self.assertEqual(result['pages'], 84)
         self.assertTrue((p.OUT / 'sources/mode.txt').is_file())
+
+    def test_screenshot_free_edition_has_no_original_pdf(self):
+        data, manifest = p.corpus.load()
+        d = next(d for d in data['documents'] if d['id'] == 'activity-without-transition')
+        m = next(m for m in manifest if m['id'] == d['id'])
+        self.assertTrue(m['images_omitted'])
+        self.assertTrue(m['original_pdf_withheld'])
+        self.assertEqual(p.corpus.public_source_path(d), 'sources/activity-without-transition.txt')
+        self.assertFalse((p.OUT / 'sources/activity-without-transition.pdf').exists())
+        html = (p.OUT / p.corpus.path(d)).read_text(encoding='utf-8')
+        self.assertIn('No LinkedIn screenshots or other images are included', html)
+        self.assertNotIn('<img', html)
+
+    def test_withheld_pdf_edition_cannot_be_reimported(self):
+        import ingest_corpus
+        from pathlib import Path
+        with self.assertRaisesRegex(ValueError, 'extraction is prohibited'):
+            ingest_corpus.ingest(Path('not-accessed'), ['activity-without-transition'])
 
     def test_missing_identity_fails(self):
         file = p.OUT / 'corpus/catalog.json'
