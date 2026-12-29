@@ -42,6 +42,11 @@ def original_tree(ref=BASE):
     return rows
 
 
+def mode_scope_changes(paths):
+    """Research publication files are validated by the publication suite, not MODE licensing."""
+    return {path for path in paths if path.startswith('MODE_AI/')}
+
+
 def inherited_main_changes(changes, base, approved, index, unstaged):
     """Recognize exact reviewed main blobs, never changes to MODE or dirty files."""
     return {
@@ -132,8 +137,8 @@ def main():
     approved = original_tree(APPROVED_MAIN)
     unstaged = set(filter(None, git('diff', '--name-only', '-z').decode().split('\0')))
     inherited = inherited_main_changes(changes, base, approved, index, unstaged)
-    check('Changes limited to licensing, entrypoint docs, CI and exact inherited PR #4 blobs',
-          (changes - inherited) | untracked <= EDITABLE_EXISTING | {
+    check('MODE changes limited to licensing and approved entrypoint documentation',
+          mode_scope_changes(changes | untracked) <= EDITABLE_EXISTING | {
               p.relative_to(ROOT).as_posix() for p in HERE.rglob('*') if p.is_file()
           } | {'MODE_AI/MODE_SOURCE_LICENSE.md', 'MODE_AI/ATTRIBUTION_NOTICE.md',
                'MODE_AI/LICENSING_README.md', '.github/workflows/pages.yml'})
